@@ -17,6 +17,10 @@ public class CreateOrganizerRequest {
     @Size(max = 150, message = "L'email ne doit pas dépasser 150 caractères")
     private String email;
 
+    @NotBlank(message = "Le mot de passe est obligatoire")
+    @Size(min = 8, max = 72, message = "Le mot de passe doit contenir entre 8 et 72 caractères")
+    private String password;
+
     @NotBlank(message = "Le nom de l'organisation est obligatoire")
     @Size(max = 150, message = "Le nom de l'organisation ne doit pas dépasser 150 caractères")
     private String organizationName;
